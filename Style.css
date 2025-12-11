@@ -1,0 +1,632 @@
+/*Sirve para que tengas una paginacion que al final de la pagina pulsando un boton te lleve a la suguiente pagina*/
+.pagination li a.disabled {
+    color: #dddddd;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0px;
+}
+
+.pagination li a {
+    display: block;
+    padding: 8px 12px;
+    text-decoration: none;
+    border: 1px solid black;
+    color: black;
+    margin: 0 4px;
+    border-radius: 5px;
+}
+
+.pagination li a.active {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.pagination li a:hover:not(.active) {
+    background-color: lightgray;
+}
+
+form {
+    border-radius: 1%;
+    background-color: #f2f2f2;
+    padding: 1%;
+}
+
+input[type=text],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type=submit] {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background-color: #45a049;
+}
+
+.imagenes:hover {
+    transform: scale(1.05);
+}
+
+/*El ha1 y el h2.cars los usa la pagina 3 que esta tematizada sobre cosas de cars*/
+h1.cars {
+    text-decoration-line: underline;
+    text-decoration-color: gray;
+    color: blue
+}
+
+h2.cars {
+    color: #008CBA
+}
+
+h1 {
+    text-decoration-line: underline;
+    text-decoration-color: gray;
+    color: tomato
+}
+
+h2 {
+    color: orangered
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+}
+
+body {
+    font-size: 20px;
+}
+
+.button {
+    background-color: #66D;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.button1 {
+    border-radius: 8px;
+    border: 2px solid #04AA6D;
+}
+
+.button2 {
+    border-radius: 8px;
+    border: 2px solid #04AA6D;
+}
+
+.button3 {
+    border-radius: 8px;
+    border: 2px solid #008CBA;
+}
+
+.button4 {
+    border-radius: 8px;
+    border: 2px solid dodgerblue;
+    color: black;
+}
+
+.button5 {
+    border-radius: 8px;
+    border: 2px solid red;
+}
+
+.button1:hover {
+    background-color: #04AA6D;
+    color: white;
+}
+
+.button2:hover {
+    background-color: #008CBA;
+    color: white;
+}
+
+.button3:hover {
+    background-color: #f44336;
+    color: white;
+}
+
+.button4:hover {
+    background-color: gray;
+}
+
+.button5:hover {
+    background-color: red;
+    color: white;
+}
+
+.contenedor-botones {
+    display: flex;
+    /* Coloca los elementos hijos uno al lado del otro */
+    gap: 10px;
+    /* Añade un espacio de 10px entre los botones */
+}
+
+body {
+    /* Degradado lineal de rojo a azul, de izquierda a derecha */
+    background-image: repeating-conic-gradient(blue 10%, green 20%);
+}
+
+body ul {
+    list-style-type: square;
+    /* Cambia los puntos por cuadrados */
+    list-style-position: inside;
+}
+
+body ol {
+    list-style-type: upper-roman;
+    /* Cambia los números por romanos mayúsculas */
+    list-style-position: inside;
+}
+
+
+.dropbtn {
+    background-color: #38444d;
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    /* Barra en horizontal */
+    justify-content: space-between;
+    /* Menú a la izquierda, audio a la derecha */
+    align-items: center;
+    /* Centrado vertical */
+    background-color: #38444d;
+}
+
+h2,
+p {
+    margin: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #38444d;
+    display: flex;
+    gap: 20px;
+}
+
+nav li a,
+.dropbtn {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav audio {
+    margin-right: 20px;
+    /* Separación del borde derecho */
+}
+
+li a:hover,
+.dropdown:hover .dropbtn {
+    background-color: red;
+}
+
+li.dropdown {
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+img {
+    border-radius: 8%;
+}
+
+#img1 {
+    filter: sepia(1);
+}
+
+.grid-container {
+    display: grid;
+    /* Define 3 filas y 4 columnas base para una mejor alineación visual. */
+    /* Usamos 'fr' para que las columnas tengan un ancho proporcional flexible. */
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    /* Define áreas con nombres para posicionar fácilmente los elementos. */
+    grid-template-areas:
+        "c1 c1 c2 c2"
+        /* Primera fila: dos elementos que abarcan 2 columnas cada uno */
+        "c3 c3 c4 c4"
+        /* Segunda fila: dos elementos que abarcan 2 columnas cada uno */
+        "c5 c5 c6 c6"
+        /* Tercera fila: tres elementos, el del medio abarca 2 columnas */
+        "c8 c8 c9 c9";
+    gap: 10px;
+    /* Espacio entre las cuadrículas */
+    padding: 10px;
+    width: 80%;
+    /* Ancho total del contenedor */
+    margin: auto;
+    /* Centrar el contenedor */
+}
+
+.grid-item {
+    background-color: rgb(0, 0, 0, 0);
+    border: 3px solid black;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+/* Media query para hacer el diseño responsive en pantallas más pequeñas si se desea */
+@media (max-width: 600px) {
+    .contenedor-cuadricula {
+        grid-template-areas:
+            "c1 c1 c1 c1"
+            "c2 c2 c2 c2"
+            "c3 c3 c3 c3"
+            "c4 c4 c4 c4"
+            "c5 c5 c5 c5"
+            "c6 c6 c6 c6"
+            "c7 c7 c7 c7";
+    }
+}
+
+/*Es para que el contenedor donde estan las imagenes de los coches este en el centro de la pagina*/
+.grid-container-coches {
+    grid-template-areas:
+        "c0 c1 c1 c2"
+        /* Primera fila: dos elementos que abarcan 2 columnas cada uno */
+        "c3 c3 c4 c4"
+        /* Segunda fila: dos elementos que abarcan 2 columnas cada uno */
+        "c5 c6 c6 c7"
+        /* Tercera fila: tres elementos, el del medio abarca 2 columnas */
+        "c8 c8 c9 c9";
+}
+
+/*Es para que cada contenedor de cada nissan tenga el mismo color de fondo*/
+.grid-item-nissan {
+    border: 3px solid blue, gray;
+}
+
+/*Sirve para crear unos ejercicios tipo test*/
+.feedback {
+    display: none;
+    font-weight: bold;
+}
+
+.feedback.correcto {
+    color: #00ff99;
+    /* verde */
+}
+
+.feedback.incorrecto {
+    color: red;
+    /* rojo */
+}
+
+#correcto:checked~.feedback.correcto {
+    display: inline;
+}
+
+#incorrecto:checked~.feedback.incorrecto {
+    display: inline;
+}
+
+.container {
+    background-color: #2c2c2c;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #000;
+    width: 400px;
+    margin: 0 auto;
+}
+
+/*Sirve para que el border se han puntos*/
+#dotted {
+    border-style: dotted;
+}
+
+/*Sirve para que el border se han rayas*/
+#dashed {
+    border-style: dashed;
+}
+
+/*Sirve para que haya doble borde*/
+#double {
+    border-style: double;
+}
+
+/*Color del borde de la pagina de Fast and Furious*/
+body.fast {
+    background-image: repeating-conic-gradient(blue 10%, gray 20%);
+}
+
+/*Color del borde de la pagina de Cars*/
+body.cars {
+    background-image: repeating-conic-gradient(red 10%, yellow 20%);
+}
+
+/*Color del borde de la pagina de Need for Speed*/
+body.need {
+    background-image: repeating-conic-gradient(white 10%, blue 20%);
+}
+
+/*Color del borde de la pagina de GRan Turismo*/
+body.gran {
+    background-image: repeating-conic-gradient(blue 10%, red 20%);
+}
+
+/*Color del borde de la pagina de F1*/
+body.f1 {
+    background-image: repeating-conic-gradient(yellow 10%, blue 20%);
+}
+
+/*Color del borde de la pagina de Need for Spees Juego*/
+body.need-juego {
+    background-image: repeating-conic-gradient(blue 10%, white 20%);
+}
+
+/*Color del borde de la pagina del Nissan GT-R*/
+body.nissan {
+    background-image: repeating-conic-gradient(gray 10%, blue 20%);
+}
+
+/*Color del borde de la pagina del Toyota Supra*/
+body.supra {
+    background-image: repeating-conic-gradient(white 10%, orange 20%);
+}
+
+/*Color del borde de la pagina del Toyota Celica*/
+body.celica {
+    background-image: repeating-conic-gradient(gray 10%, purple 20%);
+}
+
+/*Sirve para decirle al parrafo y al h3 que tipo de letra quiero*/
+p.pagina {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h3.titulo {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/*Sirve para que cunado tu lo visites, se pone de un color para saber que ya lo has visitado*/
+a.need:visited {
+    color: tomato;
+}
+
+/*Sirve para que cuando tu le lickes al enlace slaga del color que tu le digas*/
+a.speed:active {
+    color: red
+}
+
+/*Sirve para que la lista descridtiva tenga iconos*/
+dt::before {
+    content: "● ";
+}
+
+dd::before {
+    content: " ● ";
+}
+
+/*Sirve para decirle que a los h2 y las etiquetas img que tengan esta clase se pongan en el centro de la pagina*/
+h2.coches {
+    text-align: center;
+}
+
+/*Sirve para que la barra de navegación simpre la estes viendo*/
+nav.barra {
+    position: sticky;
+    top: 0;
+    padding: 0px;
+    z-index: 10;
+}
+
+/*Sirve para que si tu añades un header tenga una imagen de fondo*/
+header.inicio {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.9)),
+        url('https://gaugemagazine.com/wp-content/uploads/2024/12/JDM-Cars.png') center/cover fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+header.fast {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.9)),
+        url('Imagenes/fast.jpg') center/cover fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+header.cars {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.9)),
+        url('Imagenes/cars.jpg') center/cover fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+header.need {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.9)),
+        url('Imagenes/need.png') center/cover fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+header.gran {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.9)),
+        url('Imagenes/gran\ 2.jpg') center/cover fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+header.f1 {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.9)),
+        url('Imagenes/f1\ 2.jpg') center/cover fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+/*supra y gtr*/
+header.gs {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.9)),
+        url('Imagenes/skyline\ y\ supra.jpg') center/cover fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+header.celica {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.9)),
+        url('Imagenes/celica\ 2.jpg') center/cover fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+/*Esto sirve para poner una imagen centrada en la imagen de fondo*/
+img.jdm {
+    position: absolute;
+    top: 100px;
+    text-align: center;
+}
+
+img.fast {
+    position: absolute;
+    top: 250px;
+    left: 400px;
+    text-align: center;
+}
+
+img.cars {
+    position: absolute;
+    top: 190px;
+    text-align: center;
+}
+
+img.need {
+    position: absolute;
+    top: 190px;
+    text-align: center;
+}
+
+img.gran {
+    position: absolute;
+    top: 190px;
+    text-align: center;
+}
+
+img.f1 {
+    position: absolute;
+    top: 220px;
+    text-align: center;
+}
+
+img.gtr {
+    position: absolute;
+    top: 110px;
+    text-align: center;
+}
+
+img.supra {
+    position: absolute;
+    top: 110px;
+    text-align: center;
+}
+
+img.celica{
+    position: absolute;
+    top: 110px;
+    text-align: center;
+}
